@@ -2,7 +2,7 @@
 
 **Project Details.**
 
-This project is somewhat related to nlp in which we import some library i.e Spacy and NLTK 
+This project is somewhat related to nlp in which we import some libraries, e.g. spaCy and NLTK 
 
 Features 
 
